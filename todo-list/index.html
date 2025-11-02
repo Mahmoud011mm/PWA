@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <html>
+    <head>
+      <!-- Set character encoding -->
+      <meta charset="utf-8" />
+      <!-- Set the viewport -->
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Todo List</title>
+      <link rel="stylesheet" href="index.css" />
+
+      <link rel="manifest" href="./manifest/manifest.webmanifest" />
+    </head>
+    <body>
+      <h1>To Do Organizer</h1>
+      <script>
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js").then(() => {
+            console.log("registered");
+          });
+        });
+      </script>
+      <script src="index.js"></script>
+    </body>
+  </html>
+</html>
